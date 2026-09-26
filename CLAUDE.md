@@ -21,6 +21,10 @@ A Home Assistant custom integration for Tendrix Grove Hubs, installable via HACS
 * Shared code (`tendrix-seed`, `tendrix-heartwood`, `tendrix-cambium`, Genome
   `.proto`) is changed only in the main repository and consumed by tag
   (`core-vX.Y.Z`). Never copy and edit it here.
+* **Tests come first** (DEC-022): write the test cases from the spec
+  requirements the task lists, watch them fail, then implement until they pass.
+  Tests encode the requirement, not the implementation — when they disagree, the
+  spec decides. Never weaken or rewrite a test to get a green build.
 * Safety (`SAF-` requirements) is never weakened to make something work.
 
 ## Picking up a task
