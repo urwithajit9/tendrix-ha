@@ -1,0 +1,31 @@
+# CLAUDE.md — Tendrix for Home Assistant
+
+Read the main repository first: https://github.com/urwithajit9/tendrix — `CLAUDE.md`, then `docs/spec/`,
+`docs/plan/`, `docs/DECISIONS.md`. Clone it next to this one
+(`../tendrix`) so you can read the spec locally.
+
+## This repository
+
+A Home Assistant custom integration for Tendrix Grove Hubs, installable via HACS. Talks only to the hub's local API; all control goes through Cambium and Heartwood, so Tendrix safety limits always apply.
+
+* Plan: Phase 4 — `docs/plan/phase-4-apps.md` **P4-T11**. Needs the hub local API (P1-T12) first.
+* Stack: Python, Home Assistant integration framework, `aiohttp` client for the hub local API (`/local/v1`). Spec: `docs/spec/08-apps.md` §8.3 (APP-060…062).
+
+## Rules (same as the main repository)
+
+* No `Co-Authored-By`, "Generated with …" or any AI attribution in commit
+  messages or PR descriptions (DEC-019). Author: `urwithajit9 <urwithajit9@gmail.com>`.
+* Commit subjects mention the task ID, e.g. `P2-T06: read soil probe`.
+* Spec, plan and decisions live only in the main repository: https://github.com/urwithajit9/tendrix
+  (`docs/spec/`, `docs/plan/`, `docs/DECISIONS.md`). Update them there.
+* Shared code (`tendrix-seed`, `tendrix-heartwood`, `tendrix-cambium`, Genome
+  `.proto`) is changed only in the main repository and consumed by tag
+  (`core-vX.Y.Z`). Never copy and edit it here.
+* Safety (`SAF-` requirements) is never weakened to make something work.
+
+## Picking up a task
+
+1. Open the phase file in the main repository, pick the first ⬜ 🤖 task for
+   this repository whose dependencies are ✅.
+2. Mark it 🔄 **in the main repository** (plan files live there), implement
+   here with tests, then mark it ✅ there with its boxes ticked.
