@@ -1,0 +1,17 @@
+{
+  "domain": "tendrix",
+  "name": "Tendrix",
+  "codeowners": [
+    "@urwithajit9"
+  ],
+  "config_flow": true,
+  "documentation": "https://github.com/urwithajit9/tendrix-ha",
+  "integration_type": "hub",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/urwithajit9/tendrix-ha/issues",
+  "requirements": [],
+  "version": "0.1.0",
+  "zeroconf": [
+    "_tendrix._tcp.local."
+  ]
+}

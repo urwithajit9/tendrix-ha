@@ -1,0 +1,16 @@
+water_now:
+  target:
+    entity:
+      integration: tendrix
+      domain: sensor
+      device_class: moisture
+  fields:
+    duration_s:
+      required: true
+      example: 120
+      selector:
+        number:
+          min: 60
+          max: 900
+          step: 30
+          unit_of_measurement: s
