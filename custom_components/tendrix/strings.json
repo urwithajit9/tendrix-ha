@@ -1,0 +1,41 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Pair with a Tendrix hub",
+        "description": "Issue a token on the hub with `trowel pair`. The fingerprint is the SHA-256 of the hub's certificate: `openssl x509 -inform der -in /var/lib/tendrix/api/hub-api.cert.der -noout -fingerprint -sha256` on the hub.",
+        "data": {
+          "host": "Host",
+          "port": "Port",
+          "site": "Site id",
+          "token": "Pairing token",
+          "fingerprint": "Certificate fingerprint (SHA-256)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Could not reach the hub.",
+      "invalid_auth": "The hub refused this token.",
+      "fingerprint_mismatch": "The hub's certificate does not match this fingerprint. This may not be your hub.",
+      "invalid_fingerprint": "Expected 64 hex digits (colons allowed).",
+      "wrong_site": "This hub does not serve that site id."
+    },
+    "abort": {
+      "already_configured": "This hub is already set up.",
+      "not_tendrix_hub": "That device does not say which Tendrix site it is."
+    },
+    "flow_title": "{name}"
+  },
+  "services": {
+    "water_now": {
+      "name": "Water now",
+      "description": "Ask the hub to water this zone. Heartwood still applies every safety limit and may refuse.",
+      "fields": {
+        "duration_s": {
+          "name": "Duration",
+          "description": "Seconds, 60 to 900."
+        }
+      }
+    }
+  }
+}
