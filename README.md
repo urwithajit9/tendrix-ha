@@ -3,7 +3,7 @@
 A Home Assistant custom integration for Tendrix Grove Hubs, installable via HACS. Talks only to the hub's local API; all control goes through Cambium and Heartwood, so Tendrix safety limits always apply.
 
 Part of **Tendrix**. The specification, development plan and decisions are in
-the main repository: [https://github.com/urwithajit9/tendrix](https://github.com/urwithajit9/tendrix) (private).
+the main repository: [https://github.com/urwithajit9/tendrix](https://github.com/urwithajit9/tendrix).
 
 ## Status
 
