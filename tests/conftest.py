@@ -54,8 +54,8 @@ def _zone(zone_id: int, name: str, moisture: float | None, stale: bool) -> dict:
 SITE_BODY = {
     "id": SITE,
     "name": "Home",
-    "lat": 12.97,
-    "lon": 77.59,
+    "lat": 35.68,
+    "lon": 139.65,
     "utc_offset_s": 19800,
     "hold_until": None,
     "away": False,
