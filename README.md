@@ -70,3 +70,7 @@ Python, Home Assistant integration framework, `aiohttp` client for the hub local
 ## Shared code
 
 No code dependency on the main repository; it uses the hub's local REST API (OpenAPI published by `hub-api`).
+
+## License
+
+Apache License 2.0, see [LICENSE](LICENSE).
